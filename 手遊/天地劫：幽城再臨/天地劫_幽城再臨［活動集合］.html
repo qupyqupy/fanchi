@@ -138,6 +138,7 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
   activityArr.push('');//白浪逐潮
   activityArr.push('');//時何來春
   activityArr.push('');//千山重明
+  activityArr.push('');//空山來客
 
 
 
@@ -173,6 +174,7 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
   paArr.push('白浪逐潮');
   paArr.push('時何來春');
   paArr.push('千山重明');
+  paArr.push('空山來客');
 
 
   var contentArr = [];
@@ -207,6 +209,7 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
   contentArr.push(getAct28(1));
   contentArr.push(getAct29(1));
   contentArr.push(getAct30(1));
+  contentArr.push(getAct31(1));
 
   var pArr = [];
   pArr.push([]);
@@ -240,6 +243,7 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
   pArr.push(getAct28(2));
   pArr.push(getAct29(2));
   pArr.push(getAct30(2));
+  pArr.push(getAct31(2));
 
 
   var firstEnter = 0 ; 
@@ -302,7 +306,7 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
 
   initAct(1);
 
-  function getAct31(idx) {
+  function getAct32(idx) {
     if (idx == 2){
       var resultIdx = [];
       resultIdx.push('');
@@ -316,6 +320,21 @@ background-position: 0 0, 0 0, 5em 5em, 5em 5em;
     var result = [] ;
     result.push('');
     result.push('');
+
+    return result;
+  }
+
+  function getAct31(idx) {
+    if (idx == 2){
+      var resultIdx = [];
+      resultIdx.push('');
+      resultIdx.push('空山來客');
+
+      return resultIdx;
+    }
+    var result = [] ;
+    result.push('');
+    result.push('<div class="title_text">空山來客</div> <p><span class="global_name_span">雷禁</span>收養了<span class="global_name_span">李輕素</span>並傳其天瑤派劍法，但是並不給她師徒名分，<span class="global_name_span">雷禁</span>設下陣法，只要<span class="global_name_span">李輕素</span>能破陣就答應收她為徒。</p> <p><span class="global_name_span">雷禁</span>離開後，<span class="global_name_span">李輕素</span>苦修十年終於破陣。</p> <p><iframe allowfullscreen="" class="no-convert" frameborder="0" height="315" src="https://www.youtube.com/embed/K5u3nKuAb70?wmode=transparent" title="YouTube video player" width="560"></iframe></p> <p>但如今［天瑤派］遭逢巨變，<span class="global_name_span">雷禁</span>更早已辭世，<span class="global_name_span">李輕素</span>接連找上［靈山老人］、［神隱上人］這兩位師兄，得知［天瑤派］這幾年的衰敗，看兩個師兄並沒有復興門派的意願，<span class="global_name_span">李輕素</span>護住天瑤派典籍，想要重新讓［天瑤派］威震江湖。</p> <p>再過十年，一個年輕的紅衣武者在客棧留下［天瑤派］的名號。</p> <p><iframe allowfullscreen="" class="no-convert" frameborder="0" height="315" src="https://www.youtube.com/embed/eiOsMTDBDT4?wmode=transparent" title="YouTube video player" width="560"></iframe></p>');
 
     return result;
   }
